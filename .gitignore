@@ -1,0 +1,46 @@
+# =====================================================================
+# Python Crash Course (3rd Edition) & Mini Game Project (.gitignore)
+# =====================================================================
+
+# --- Byte-compiled / optimized / DLL files ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Virtual environments (cho pygame, pytest, v.v.) ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Testing & Coverage (Chương 11 dùng pytest) ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Build / Distribution / PyInstaller (nếu đóng gói game thành .exe) ---
+build/
+dist/
+*.egg-info/
+.eggs/
+*.spec
+
+# --- Logs & biến môi trường ---
+*.log
+.env
+.env.*
+
+# --- Game Project (Lưu ý: KHÔNG ignore ảnh/âm thanh asset như .bmp, .png, .wav) ---
+# Nếu game sinh file save tạm không muốn đẩy lên Git, có thể bỏ comment dòng dưới:
+# *.sav
+
+# --- VS Code / IDE ---
+.vscode/
+.idea/
+
+# --- Hệ điều hành (Windows / macOS) ---
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+.DS_Store
