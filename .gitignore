@@ -35,9 +35,13 @@ dist/
 # Nếu game sinh file save tạm không muốn đẩy lên Git, có thể bỏ comment dòng dưới:
 # *.sav
 
-# --- VS Code / IDE ---
+# --- VS Code / IDE / Jupyter & AI Tutor Rules ---
 .vscode/
 .idea/
+.ipynb_checkpoints/
+AGENTS.md
+GEMINI.md
+.agents/
 
 # --- Hệ điều hành (Windows / macOS) ---
 Thumbs.db
